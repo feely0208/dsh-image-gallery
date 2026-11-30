@@ -1,6 +1,6 @@
 {
   "name": "@deepwhale-cn/dsh-image-gallery",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "深鲸图寻：在当前会话里集中看图片（缩略图墙、大图、下载、定位原消息），并支持会话内搜索跳转。长聊天找图找话不用翻到吐血。只读本机会话，不联网、不上传。",
   "license": "MIT",
   "type": "module",

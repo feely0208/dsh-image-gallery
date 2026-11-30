@@ -48,3 +48,5 @@ dsh plugin --profile <profile> add @deepwhale-cn/dsh-image-gallery
 1.0.0 —— 首个可用版本：图片墙、大图、下载、定位、会话搜索。
 
 MIT · 温州深鲸智能科技有限公司 · powered by dwh · https://deepwhale.org.cn
+
+<p align="right"><a href="https://deepwhale.org.cn"><img src="https://raw.githubusercontent.com/feely0208/dsh-image-gallery/main/docs/badge.png" alt="powered by dwh" width="264"></a></p>
