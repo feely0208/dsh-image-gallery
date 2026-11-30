@@ -1,0 +1,44 @@
+{
+  "name": "@deepwhale-cn/dsh-image-gallery",
+  "version": "1.0.0",
+  "description": "深鲸图寻：在当前会话里集中看图片（缩略图墙、大图、下载、定位原消息），并支持会话内搜索跳转。长聊天找图找话不用翻到吐血。只读本机会话，不联网、不上传。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": ">=0.1.0-rc.6 <2.0.0",
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "image-gallery",
+    "chat-images",
+    "session-search",
+    "deepwhale"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  }
+}
