@@ -6,7 +6,7 @@
 
 装好后，**不用去左侧栏找**。看任意一条助手回复下方的操作栏（复制 / 赞 / 踩 那一排），最右边会多出两个图标：
 
-![入口位置：每条助手回复下方的操作栏，六宫格=本会话图片，放大镜=搜索本会话](https://raw.githubusercontent.com/feely0208/dsh-image-gallery/main/docs/where-to-find.png)
+![入口位置：每条助手回复下方的操作栏，六宫格=本会话图片，放大镜=搜索本会话](https://www.deepwhale.org.cn/assets/docs/where-to-find.png)
 
 - ① 六宫格 = **本会话图片**
 - ② 放大镜 = **搜索本会话**
@@ -49,4 +49,4 @@ dsh plugin --profile <profile> add @deepwhale-cn/dsh-image-gallery
 
 MIT · 温州深鲸智能科技有限公司 · powered by dwh · https://deepwhale.org.cn
 
-<p align="right"><a href="https://deepwhale.org.cn"><img src="https://raw.githubusercontent.com/feely0208/dsh-image-gallery/main/docs/badge.png" alt="powered by dwh" width="264"></a></p>
+<p align="right"><a href="https://deepwhale.org.cn"><img src="https://www.deepwhale.org.cn/assets/docs/badge.png" alt="powered by dwh" width="264"></a></p>
